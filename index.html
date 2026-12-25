@@ -2,29 +2,16 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#10172b">
-<title>NEW YEAR STREAMER QUIZ</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#101114"><title>BlitzSurvey</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="snow" aria-hidden="true"></div><div class="glow glow-a"></div><div class="glow glow-b"></div>
-<header class="topbar"><a class="brand" href="#"><span class="brand-mark">❄</span><span>NY<span class="brand-accent">QUIZ</span></span></a><div class="top-actions"><span class="live-pill"><i></i> HOLIDAY SPECIAL</span><button class="sound-btn" id="soundBtn" aria-label="Музыка">♫ <span>Музыка: выкл.</span></button></div></header>
+<header class="topbar"><a class="brand" href="./">BLITZ<span>SURVEY</span></a><span class="top-note">ВИКТОРИНА</span></header>
 <main class="shell">
-<section class="hero" id="homeView">
-  <div class="hero-copy"><div class="eyebrow"><span>✦</span> НОВОГОДНИЙ СПЕЦВЫПУСК <span>✦</span></div>
-  <h1>STREAMER<br><em>BLITZ</em><span class="year">2026</span></h1>
-  <p class="hero-lead">Три стримера. Три раунда. Один новогодний чемпион.</p>
-  <p class="hero-note">Проверь свою память, угадай ответы и забери место в праздничном топе.</p>
-  <div class="hero-cta"><button class="primary-btn" id="startBtn">Начать викторину <span>→</span></button><a class="text-link" href="#rules">Как играть <span>↘</span></a></div>
-  <div class="hero-stats"><div><b>03</b><span>СТРИМЕРА</span></div><div><b>∞</b><span>ЭМОЦИЙ</span></div><div><b>01</b><span>ПОБЕДИТЕЛЬ</span></div></div></div>
-  <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-snowflake">❄</div><div class="gift gift-one">🎁</div><div class="gift gift-two">🎄</div><div class="hero-card"><div class="hero-card-top"><span>THE STREAMER QUIZ</span><span>№ 001</span></div><div class="hero-portraits"><img src="assets/megarush51.webp" alt="MEGARUSH51"><img src="assets/joskiy.webp" alt="JOSKIY"><img src="assets/del1ght.webp" alt="DEL1GHT"></div><div class="hero-card-bottom"><span>WHO KNOWS THEM BEST?</span><b>★ ★ ★</b></div></div><div class="hero-sticker">LET'S<br>GO!</div></div>
-</section>
-<section class="streamers-section" id="rounds"><div class="section-head"><div><div class="eyebrow">ВЫБИРАЙ СВОЙ МАРШРУТ</div><h2>ТВОИ <span>СТРИМЕРЫ</span></h2></div><p>Проходи раунды по порядку<br>или выбирай любимого.</p></div><div class="streamer-grid" id="streamerGrid"></div></section>
-<section class="rules" id="rules"><div class="rules-icon">✦</div><div><div class="eyebrow">ПРАВИЛА ПРОСТЫЕ</div><h2>ОТВЕЧАЙ. <span>ЗАРАБАТЫВАЙ ОЧКИ.</span></h2><p>За правильный ответ начисляются баллы. После каждого раунда увидишь разбор, а в конце — свой результат и таблицу участников на этом устройстве.</p></div><div class="rules-number">01—03</div></section>
-<footer><span>© 2026 NEW YEAR STREAMER QUIZ</span><span>СДЕЛАНО ДЛЯ НОВОГОДНЕГО НАСТРОЕНИЯ <b>✦</b></span></footer>
+<section class="intro"><p class="eyebrow">STREAMER QUIZ</p><h1>Блиц-опрос</h1><p>Выбери раунд и проверь, насколько хорошо ты знаешь стримеров.</p></section>
+<section class="rounds"><div class="section-title"><h2>Выбери раунд</h2><span id="roundCount"></span></div><div class="streamer-grid" id="streamerGrid"></div></section>
+<footer>BLITZSURVEY</footer>
 </main>
-<div class="modal-backdrop hidden" id="modal"><section class="quiz-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="close-btn" id="closeModal" aria-label="Закрыть">×</button><div id="quizContent"></div></section></div>
+<div class="modal-backdrop hidden" id="modal"><section class="quiz-modal" role="dialog" aria-modal="true"><button class="close-btn" id="closeModal" aria-label="Закрыть">×</button><div id="quizContent"></div></section></div>
 <script src="app.js"></script>
 </body></html>
