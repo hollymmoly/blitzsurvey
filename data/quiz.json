@@ -1,0 +1,74 @@
+{
+  "title": "NEW YEAR STREAMER QUIZ",
+  "subtitle": "Новогодний блиц про любимых стримеров",
+  "streamers": [
+    {
+      "id": "megarush51",
+      "name": "MEGARUSH51",
+      "tag": "Раунд 01",
+      "photo": "assets/megarush51.webp",
+      "description": "Проверим, насколько хорошо ты знаешь MEGARUSH51."
+    },
+    {
+      "id": "joskiy",
+      "name": "JOSKIY",
+      "tag": "Раунд 02",
+      "photo": "assets/joskiy.webp",
+      "description": "Время вопросов про JOSKIY."
+    },
+    {
+      "id": "del1ght",
+      "name": "DEL1GHT",
+      "tag": "Раунд 03",
+      "photo": "assets/del1ght.webp",
+      "description": "Финальный раунд — DEL1GHT."
+    }
+  ],
+  "questions": [
+    {
+      "id": "m1",
+      "streamerId": "megarush51",
+      "text": "Какой момент со стрима MEGARUSH51 ты запомнил больше всего?",
+      "type": "choice",
+      "media": "",
+      "options": [
+        "Самый смешной момент",
+        "Неожиданный фейл",
+        "Эпичный хайлайт",
+        "Свой вариант"
+      ],
+      "correctIndex": 0,
+      "explanation": "Это демо-вопрос. Замени его на свой в админ-панели."
+    },
+    {
+      "id": "j1",
+      "streamerId": "joskiy",
+      "text": "Что лучше всего описывает стиль JOSKIY?",
+      "type": "choice",
+      "media": "",
+      "options": [
+        "Спокойствие",
+        "Эмоции и движ",
+        "Полная загадка",
+        "Свой вариант"
+      ],
+      "correctIndex": 1,
+      "explanation": "Это демо-вопрос. Замени его на свой в админ-панели."
+    },
+    {
+      "id": "d1",
+      "streamerId": "del1ght",
+      "text": "Готов к финальному вопросу про DEL1GHT?",
+      "type": "choice",
+      "media": "",
+      "options": [
+        "Всегда готов!",
+        "Я тут случайно",
+        "Нужна подсказка",
+        "Свой вариант"
+      ],
+      "correctIndex": 0,
+      "explanation": "Это демо-вопрос. Замени его на свой в админ-панели."
+    }
+  ]
+}
